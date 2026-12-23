@@ -1,0 +1,14 @@
+{
+  "client_id": "https://raw.githubusercontent.com/neo-vercel-1223/neo-43d6-cimd/main/client.json",
+  "client_name": "neo-43d6-cimd",
+  "redirect_uris": [
+    "http://localhost:3000/cb"
+  ],
+  "grant_types": [
+    "client_credentials",
+    "authorization_code",
+    "refresh_token"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid ema_issuer:manage"
+}
