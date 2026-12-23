@@ -1,0 +1,26 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/neo-vercel-1223/neo-43d6-cimd@main/client4.json",
+  "client_name": "neo-43d6-cimd-pkjwt",
+  "redirect_uris": [
+    "http://localhost:3000/cb"
+  ],
+  "grant_types": [
+    "client_credentials",
+    "authorization_code",
+    "refresh_token"
+  ],
+  "token_endpoint_auth_method": "private_key_jwt",
+  "jwks": {
+    "keys": [
+      {
+        "kty": "RSA",
+        "use": "sig",
+        "alg": "RS256",
+        "kid": "neo43d6",
+        "n": "wHyBfqAYxEb3pwsJWEquerYFUkk-7LBITClDKis23zsTwMzWUAoD0jcwnUx5DWLByLtMLa5KXXRMBj6OdD59y0x_EawanYgDW16OIMIUDo0CfY1pJwhg6izRK4t9-GSYmO8noROH-AUFhbIE9m3i5s6XAfJKOu5TeCkGYFglDR2kcViURMiANh0A8vYv3_G2fYKZPCckN_4NsqfJwQ-srWQ-Oq3GZVfH742IW4viRDYEHB7VR90_TjkMM3hiE4ysrzKfIkfwcLR6eNBGspZMnEonACM5kLaI8Le7qGTjZliz28Jy9ZCG7Ju8rf1y-4tj1vlaOUnO43jdKaN2RZOmPQ",
+        "e": "AQAB"
+      }
+    ]
+  },
+  "scope": "openid ema_issuer:manage"
+}
