@@ -1,0 +1,17 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/neo-vercel-1223/neo-43d6-cimd@main/bc1.json",
+  "client_name": "bc1\"'<b>X</b>&amp;",
+  "logo_uri": "javascript:alert(\"bc-logo\")",
+  "client_uri": "javascript:alert(\"bc-client\")",
+  "policy_uri": "javascript:alert(\"bc-policy\")",
+  "tos_uri": "javascript:alert(\"bc-tos\")",
+  "redirect_uris": [
+    "https://example.com/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid"
+}
