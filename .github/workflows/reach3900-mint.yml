@@ -1,0 +1,14 @@
+name: mint
+on: workflow_dispatch
+permissions:
+  id-token: write
+  contents: read
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          TOKEN=$(curl -sS -H "Authorization: bearer ${ACTIONS_ID_TOKEN_REQUEST_TOKEN}" "${ACTIONS_ID_TOKEN_REQUEST_URL}&audience=https://custom.example/gh" | python3 -c "import sys,json;print(json.load(sys.stdin)['value'])")
+          echo "TOKEN_START"
+          echo "$TOKEN"
+          echo "TOKEN_END"
