@@ -1,0 +1,13 @@
+{
+  "client_name": "w3-jwtbearer-cimd",
+  "redirect_uris": [
+    "https://example.com/cb"
+  ],
+  "grant_types": [
+    "authorization_code",
+    "refresh_token",
+    "urn:ietf:params:oauth:grant-type:jwt-bearer"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid"
+}
