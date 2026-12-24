@@ -1,0 +1,13 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/neo-vercel-1223/neo-43d6-cimd@main/bc4.json",
+  "client_name": "bc4-redir-html",
+  "redirect_uris": [
+    "https://example.com/cb?q=\"><svg/onload=window.__bc4=1>&z=1",
+    "https://example.com/cb2?x=%22%3E%3Csvg%20onload=window.__bc4=2%3E"
+  ],
+  "grant_types": [
+    "authorization_code"
+  ],
+  "token_endpoint_auth_method": "none",
+  "scope": "openid"
+}
