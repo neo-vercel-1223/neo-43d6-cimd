@@ -1,0 +1,15 @@
+{
+ "client_id": "https://cdn.jsdelivr.net/gh/neo-vercel-1223/neo-43d6-cimd@main/s4d_p2.json",
+ "client_name": "vcimd-s4d-p2",
+ "logo_uri": "https://s4dp2-make-10.255.255.1-rr-set-0-ttl.1u.ms/x.png",
+ "redirect_uris": [
+  "https://example.com/cb-s4a"
+ ],
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none"
+}
