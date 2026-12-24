@@ -1,0 +1,15 @@
+{
+ "client_id": "https://cdn.jsdelivr.net/gh/neo-vercel-1223/neo-43d6-cimd@main/cimd_e78a_b2.json",
+ "client_name": "vcimd-beta-e78a",
+ "redirect_uris": [
+  "https://example.net/cb-e78a"
+ ],
+ "grant_types": [
+  "authorization_code"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "scope": "openid"
+}
