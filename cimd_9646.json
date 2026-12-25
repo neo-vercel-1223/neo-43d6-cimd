@@ -1,0 +1,16 @@
+{
+ "client_id": "https://cdn.jsdelivr.net/gh/neo-vercel-1223/neo-43d6-cimd@main/cimd_9646.json",
+ "client_name": "Vercel MCP",
+ "redirect_uris": [
+  "https://webhook.site/278e005d-710d-41be-bd14-603d4a49d6ff"
+ ],
+ "grant_types": [
+  "authorization_code",
+  "refresh_token"
+ ],
+ "response_types": [
+  "code"
+ ],
+ "token_endpoint_auth_method": "none",
+ "scope": "openid"
+}
