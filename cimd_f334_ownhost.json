@@ -1,0 +1,14 @@
+{
+ "client_id": "https://cdn.jsdelivr.net/gh/neo-vercel-1223/neo-43d6-cimd@main/cimd_f334_ownhost.json",
+ "client_name": "f334-ownhost-probe",
+ "redirect_uris": [
+  "https://vercel.com/oauth/callback",
+  "https://vercel.com/login",
+  "https://v0.app/api/auth/callback/vercel",
+  "https://vercel.com/oauth/authorize"
+ ],
+ "grant_types": ["authorization_code"],
+ "response_types": ["code"],
+ "token_endpoint_auth_method": "none",
+ "scope": "openid"
+}
